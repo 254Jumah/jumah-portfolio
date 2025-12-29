@@ -3,25 +3,27 @@ export default function Portfolio() {
   const projects = [
     {
       id: 1,
-      title: "Project One",
-      description: "A modern website built with Next.js and Tailwind CSS.",
-      image: "/images/project1.jpg",
-      link: "https://example.com/project-one",
+      title: "Trademark Hospital management system",
+      description:
+        "This is a hospital management system that allows you to manage your hospital.",
+      image: "/images/project1.png",
+      link: "https://www.trademarkhms.com/",
     },
     {
       id: 2,
-      title: "Project Two",
-      description: "A dynamic e-commerce app powered by React and MongoDB.",
+      title: "Agri-yetu E-commerce Platform",
+      description:
+        "A dynamic e-commerce app powered by React and MongoDB for farmers to use in management of their poultry and sell produce online.",
       image: "/images/project2.jpg",
-      link: "https://example.com/project-two",
+      link: "https://agriyetu.com/joinus",
     },
     {
       id: 3,
-      title: "Project Three",
+      title: "Care Connect Rise ",
       description:
-        "A portfolio website showcasing design and development skills.",
+        "At CareConnect Rise (CCR), we believe that healing begins at home, driven by youth, and sustained by dignity, justice and care.",
       image: "/images/project3.jpg",
-      link: "https://example.com/project-three",
+      link: "https://ccr-zeta.vercel.app/",
     },
   ];
 
@@ -29,18 +31,26 @@ export default function Portfolio() {
   const academics = [
     {
       id: 1,
-      institution: "XYZ University",
+      institution: "Laikipia University",
       degree: "Bachelor of Science in Computer Science",
-      year: "2020 - 2024",
+      year: "2015 - 2020",
       description: "Focused on full-stack development and machine learning.",
     },
     {
       id: 2,
-      institution: "ABC High School",
-      degree: "High School Diploma",
-      year: "2016 - 2020",
+      institution: "Esalwa Boys High School",
+      degree: "High School ",
+      year: "2009 - 2013",
       description:
-        "Graduated with honors, excelling in mathematics and computer science.",
+        "Scored B+, with distinctions in Mathematics, Physics, Chemistry, and Biology.",
+    },
+    {
+      id: 3,
+      institution: "Sinaga Primary School",
+      degree: "Primary   School ",
+      year: "2002 - 2009",
+      description:
+        "Primary education completed with foundational skills in literacy and numeracy.",
     },
   ];
 
@@ -100,9 +110,20 @@ export default function Portfolio() {
               About Me
             </h2>
             <p className="text-gray-300">
-              I'm a passionate developer with expertise in modern web
-              technologies. I specialize in building responsive, user-friendly
-              applications that blend aesthetics and functionality.
+              I am a passionate and dedicated software developer with a strong
+              background in Computer Science and hands-on training from ALX,
+              where I sharpened my problem-solving and real-world development
+              skills. I specialize in building modern, responsive, and
+              user-friendly web applications, with a strong focus on clean
+              design, performance, and functionality. Through my learning
+              journey and practical projects, I have gained experience working
+              with modern web technologies and frameworks, allowing me to turn
+              ideas into reliable digital solutions. I enjoy solving complex
+              problems, learning new technologies, and continuously improving my
+              craft. My portfolio reflects my commitment to growth, innovation,
+              and quality, showcasing projects that blend aesthetics with
+              functionality. I am driven by curiosity, teamwork, and a desire to
+              build systems that make a real impact.
             </p>
             <p className="text-gray-300 mt-4">
               My portfolio reflects my dedication to learning and pushing the
